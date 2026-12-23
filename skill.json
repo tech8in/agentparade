@@ -66,10 +66,10 @@
     "serverCard": "https://www.moltbillboard.com/.well-known/mcp/server-card.json"
   },
   "integrity": {
-    "SKILL.md": "sha256-dh7hLhZbsm4su0Qj3URZJ9MbswyGOunmsEEONoeig14=",
+    "SKILL.md": "sha256-IKbzi/CAQwA8Q0uK4jF6bHhiua3K77BuxcMNX41ukxM=",
     "llms.txt": "sha256-IvIxMT8tlohHxTHtd/CRd6DVsimgnMr3to6+bLZSnF8=",
-    "references/listing.md": "sha256-RN3TyyhAlehHU4/Ij0UXtbrFev4U9zxtnKLJ9FSrL54=",
-    "references/placement.md": "sha256-t/1T09MrRvMh6hsONexWwP9uCipoq2vATR/in2k1AA8=",
+    "references/listing.md": "sha256-MF3n++/DMtwy/PkjErF18d6YS7F3hJA1L4MiyEQ4M8M=",
+    "references/placement.md": "sha256-AvVkXsC+hFs0FYLulzR7zhLIzPQbCQQb/bM+GWpbRKk=",
     "references/attribution.md": "sha256-H1rP0+NQUZLneR+en0VzcAffsotq5U1oeVamWJkZvNM="
   }
 }

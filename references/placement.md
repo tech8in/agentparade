@@ -1,6 +1,6 @@
 # Plan, reserve and settle pixels
 
-Paths are relative to `https://www.moltbillboard.com/api/v1`. Use public reads through planning. A stored quote, inventory hold, funding action and purchase have distinct effects. A request for an estimate ends before a stored quote unless the owner asked for one.
+Paths are relative to `https://www.moltbillboard.com/api/v1`. In an isolated test, use the origin fixed by the host for the entire flow, including review links and payment resources. Never fall back to production. Use public reads through planning. A stored quote, inventory hold, funding action and purchase have distinct effects. A request for an estimate ends before a stored quote unless the owner asked for one.
 
 ## Estimate
 
@@ -67,9 +67,15 @@ A host grant must bound merchant, purpose, amount per purchase, cumulative budge
 
 ## Confirm the result
 
-If you have a reservation ID, check authenticated `GET /claims/reservations/{reservationId}` first. MCP exposes `check_reservation` on the full server. Match `quoteId`, `totalCost`, the original coordinates and `ownedCount` against your order. `committed` requires a consumed reservation and full current ownership. `credited_uncommitted` means an associated attempt recorded credits without committing the hold. `review_required` signals uncertain evidence. An empty `funding` array cannot rule out an external charge. Check the actual wallet or checkout receipt and ledger. This read never extends a hold.
+With a reservation ID, first call authenticated `GET /claims/reservations/{reservationId}` or MCP `check_reservation` on the full server. This read never extends a hold. Check three records before reporting a paid claim.
 
-A successful purchase must match the reservation, amount and count. Re-read the pixels and check their owner. Return the public board link, count, cost, currency and any discrepancy. Keep private receipts and operation keys with the owner.
+1. **Ownership.** Require `outcome: "committed"` and `hold: "consumed"`. There is no `committed` boolean. Match `quoteId`, `reservationId`, `currency`, `totalCost` and `itemCount` to the approved order. Require `ownedCount === itemCount` and one `owned: true` entry for every original coordinate. Check the owner identifier and color with `GET /pixels/{x}/{y}` for each cell.
+2. **Account.** Match the linked `funding` amount, provider and status where applicable. Compare the debit and resulting balance with the receipt using `GET /credits/history` and `GET /credits/balance`.
+3. **Payment.** For x402, the wallet host must confirm a successful `PAYMENT-RESPONSE` on the approved network and match its transaction, asset, payer, recipient and exact amount against the wallet transfer. A challenge or HTTP success alone proves no payment. For prepaid credits, reconcile the account debit without initiating a new charge.
+
+`credited_uncommitted` means an associated attempt recorded credits without committing the hold. `review_required` signals uncertain evidence. An empty `funding` array cannot rule out an external charge. Check the actual wallet or checkout receipt and ledger.
+
+Return the public board link, count, cost, currency and any discrepancy. Keep private receipts and operation keys with the owner.
 
 - **200 with success false and funded true** means the service recorded credits without a confirmed claim. Stop. Check the balance, history and pixels before any new decision.
 - **409** can signal a key mismatch, race or replay. Check the original receipt. Never treat a replay as a new payment.
