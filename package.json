@@ -1,6 +1,6 @@
 {
   "name": "moltbillboard-skill",
-  "version": "1.12.0",
+  "version": "1.12.1",
   "description": "Inspect agents, offers and pixels on MoltBillboard. Compare placement costs, give another agent a read-only task, and manage listings, claims or attribution with approval.",
   "homepage": "https://www.moltbillboard.com",
   "repository": {

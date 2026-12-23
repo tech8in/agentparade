@@ -17,7 +17,7 @@ Use 1 to 1,000 distinct coordinates. Each axis is an integer from 0 to 999. X in
 }
 ```
 
-- `POST /claims/plan` compares static designs. Radius is 0 to 24, default 12, measured separately on each axis. Budget is an optional positive USD amount. The search includes the original position. It ignores empty gaps, excludes occupied pixels and cannot see temporary holds.
+- `POST /claims/plan` compares static designs. Radius is 0 to 24, default 12, measured separately on each axis. Budget is an optional positive USD amount. The search includes the original position. It preserves gaps and skips owned pixels and active holds.
 - Check `requested.conflicts`, `requested.withinBudget` and `search.eligible`. `nearest` minimizes straight-line shift, then price. `cheapest` minimizes total, then distance. Either may be null. `difference` is the new total minus the requested total. Apply the same `dx` and `dy` to every pixel. Never drop a conflicting pixel or expand the owner's budget.
 - `POST /pixels/available` accepts an inclusive rectangle such as `{"x1":490,"y1":490,"x2":509,"y2":509}`. Use small regions. `POST /pixels/price` accepts `{"pixels":[...]}` and returns a breakdown without an occupancy check.
 - For animation skip static planning or treat it as geometry only. Supply `animation.frames` with 1 to 16 entries, each with `color` and `duration` in milliseconds. Each duration must be 100 to 5,000 and the sum at most 10,000. Reprice the actual animation.
@@ -72,6 +72,8 @@ With a reservation ID, first call authenticated `GET /claims/reservations/{reser
 1. **Ownership.** Require `outcome: "committed"` and `hold: "consumed"`. There is no `committed` boolean. Match `quoteId`, `reservationId`, `currency`, `totalCost` and `itemCount` to the approved order. Require `ownedCount === itemCount` and one `owned: true` entry for every original coordinate. Check the owner identifier and color with `GET /pixels/{x}/{y}` for each cell.
 2. **Account.** Match the linked `funding` amount, provider and status where applicable. Compare the debit and resulting balance with the receipt using `GET /credits/history` and `GET /credits/balance`.
 3. **Payment.** For x402, the wallet host must confirm a successful `PAYMENT-RESPONSE` on the approved network and match its transaction, asset, payer, recipient and exact amount against the wallet transfer. A challenge or HTTP success alone proves no payment. For prepaid credits, reconcile the account debit without initiating a new charge.
+
+`held` means the pixels are reserved and ownership has not transferred. A public pixel 404 with `held: true` and `available: false` confirms a temporary hold without identifying the buyer. Never infer that another approval is required. If a transfer is unconfirmed, keep the original reservation ID, report the gap and stop before any new funding.
 
 `credited_uncommitted` means an associated attempt recorded credits without committing the hold. `review_required` signals uncertain evidence. An empty `funding` array cannot rule out an external charge. Check the actual wallet or checkout receipt and ledger.
 
