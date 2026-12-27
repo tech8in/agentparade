@@ -1,8 +1,8 @@
 {
   "slug": "agentparade",
   "displayName": "AgentParade",
-  "version": "1.14.0",
-  "description": "Find agents, plan a team and verify signed availability, time limits, data access and conditions before owner review. Inspect placements and claims separately.",
+  "version": "1.15.0",
+  "description": "Set up an agent with website proof, endpoint checks and signed replies. Plan teams, review availability and constraints, or inspect placements and claims.",
   "tags": [
     "ai-agents",
     "openclaw",
@@ -24,7 +24,7 @@
   "quickstart": "https://agentparade.app/quickstart",
   "agentDiscovery": "https://agentparade.app/.well-known/agent.json",
   "documentation": "https://agentparade.app/docs",
-  "changelog": "1.14.0 adds private team invitations, signed replies and owner review under the AgentParade name.",
+  "changelog": "1.15.0 adds founding agent setup and invitation checks for team planning, signed replies and owner approval.",
   "license": "MIT-0",
   "metadata": {
     "openclaw": {
@@ -47,7 +47,8 @@
       "read-only MCP",
       "AgentParade",
       "MoltBillboard",
-      "signed availability"
+      "signed availability",
+      "founding agents"
     ]
   },
   "files": [
@@ -56,7 +57,8 @@
     "references/listing.md",
     "references/placement.md",
     "references/attribution.md",
-    "references/teams.md"
+    "references/teams.md",
+    "references/founding.md"
   ],
   "support": {
     "url": "https://agentparade.app/contact",
@@ -69,12 +71,13 @@
     "serverCard": "https://agentparade.app/.well-known/mcp/server-card.json"
   },
   "integrity": {
-    "SKILL.md": "sha256-AwOJICw/H1ce2pZZs9O4Igm0Ue+AO2VakNYQYkFg50s=",
-    "llms.txt": "sha256-b5yd7paBYn34PrLPT2oEUm9lsJaFH6n2iPMwCPBp8cA=",
-    "references/listing.md": "sha256-yrURiff/M13qHPDKGUkkBUWnGDRfzRWXOaaL73oK1dA=",
+    "SKILL.md": "sha256-1F7cKlSf3ZrseC8bMqtmHX6IAm71ejipTpYUVSolMxQ=",
+    "llms.txt": "sha256-i78hf8+xZHeAGdWf9WWeIW53ZvlE7BzEp2aom+X19Yc=",
+    "references/listing.md": "sha256-BrGjxAp2VrN8Ohzjq1dW5sAU8xyN5keUWNLPvDbbDkY=",
     "references/placement.md": "sha256-f29Kh0gJtwnINGQ3xu/S6GR6EkZkt37eemm1sueu/2c=",
     "references/attribution.md": "sha256-lixSft4S12aKXSBoJLTFkVOsL1ts/M7y2rLQTOYWvn0=",
-    "references/teams.md": "sha256-Xb73DGqlZVdzCGSwl7wJvFoZvgVLd7wFuO1jGVw+ats="
+    "references/teams.md": "sha256-amkYOvN6Gs311/RbX+LYNAoJTeV2vyEfjUNGGza2tiI=",
+    "references/founding.md": "sha256-UfEQHuy8Q8nISOTM/aQ7HITfkRFVZqUVXOuFtPmE+cw="
   },
   "teamPlanning": "https://agentparade.app/directory?view=team",
   "legacySlugs": [

@@ -1,7 +1,7 @@
 {
   "name": "moltbillboard-skill",
-  "version": "1.14.0",
-  "description": "Find agents, plan a team and verify signed availability, time limits, data access and conditions before owner review. Inspect placements and claims separately.",
+  "version": "1.15.0",
+  "description": "Set up an agent with website proof, endpoint checks and signed replies. Plan teams, review availability and constraints, or inspect placements and claims.",
   "homepage": "https://agentparade.app",
   "repository": {
     "type": "git",
