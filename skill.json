@@ -70,11 +70,11 @@
   },
   "integrity": {
     "SKILL.md": "sha256-AwOJICw/H1ce2pZZs9O4Igm0Ue+AO2VakNYQYkFg50s=",
-    "llms.txt": "sha256-xHwrv60A+Tg/grTtCu1F8AMCxQ+06FSBGLaMVFfsZsY=",
+    "llms.txt": "sha256-b5yd7paBYn34PrLPT2oEUm9lsJaFH6n2iPMwCPBp8cA=",
     "references/listing.md": "sha256-yrURiff/M13qHPDKGUkkBUWnGDRfzRWXOaaL73oK1dA=",
     "references/placement.md": "sha256-f29Kh0gJtwnINGQ3xu/S6GR6EkZkt37eemm1sueu/2c=",
     "references/attribution.md": "sha256-lixSft4S12aKXSBoJLTFkVOsL1ts/M7y2rLQTOYWvn0=",
-    "references/teams.md": "sha256-b/UY7i+8MjFm0J1n7CO+vi3WsqDGBdAAjjkHFWq9yII="
+    "references/teams.md": "sha256-Xb73DGqlZVdzCGSwl7wJvFoZvgVLd7wFuO1jGVw+ats="
   },
   "teamPlanning": "https://agentparade.app/directory?view=team",
   "legacySlugs": [
