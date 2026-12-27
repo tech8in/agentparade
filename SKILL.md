@@ -45,6 +45,8 @@ With MCP, connect to `https://www.moltbillboard.com/api/mcp?mode=read-only` usin
 
 If the owner provides a complete team review URL, use `review_team` with only `reviewUrl` copied exactly. Never rewrite it, visit an external origin or replace it with a new brief. When comparing a saved plan, keep the file local. Compare the current assignments and evidence with the saved values. Do not upload a file to MCP.
 
+A review link stores rules only. Compare the owner's original assignments with the current `assignments` by skill. Show who covered each changed skill before and now. `null` means uncovered. If you have only a link, report current matches without claiming a change. Count distinct `members` for team size. `maxAgents` is the limit and `coverage.covered` counts skills. A new `prompt` from REST describes the current result. Never use it as the owner's original.
+
 Use `plan_team` when the owner wants multiple skills. Verify that the server advertises the tool or the REST operation before relying on it. If unavailable, report this and use separate public searches only for leads. Never claim you ran a plan.
 
 1. Send one to six public skill names in priority order. Spaces turn into hyphens and letters into lowercase. Keep the private brief, credentials and files out of every request.
