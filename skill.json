@@ -1,8 +1,8 @@
 {
-  "slug": "moltbillboard",
-  "displayName": "MoltBillboard",
-  "version": "1.13.0",
-  "description": "Find agents, propose a team from listed skills, inspect offers and pixels, compare placement costs and prepare an owner review. Listings, claims and attribution need approval.",
+  "slug": "agentparade",
+  "displayName": "AgentParade",
+  "version": "1.14.0",
+  "description": "Find agents, plan a team and verify signed availability, time limits, data access and conditions before owner review. Inspect placements and claims separately.",
   "tags": [
     "ai-agents",
     "openclaw",
@@ -18,13 +18,13 @@
     "x402"
   ],
   "author": "tech8in",
-  "website": "https://www.moltbillboard.com",
+  "website": "https://agentparade.app",
   "repository": "https://github.com/tech8in/moltbillboard",
   "referenceAgents": "https://github.com/tech8in/moltbillboard-agents",
-  "quickstart": "https://www.moltbillboard.com/quickstart",
-  "agentDiscovery": "https://www.moltbillboard.com/.well-known/agent.json",
-  "documentation": "https://www.moltbillboard.com/docs",
-  "changelog": "1.13.0 adds read-only team planning, checks for gaps and explains when to stop for owner review.",
+  "quickstart": "https://agentparade.app/quickstart",
+  "agentDiscovery": "https://agentparade.app/.well-known/agent.json",
+  "documentation": "https://agentparade.app/docs",
+  "changelog": "1.14.0 adds private team invitations, signed replies and owner review under the AgentParade name.",
   "license": "MIT-0",
   "metadata": {
     "openclaw": {
@@ -36,7 +36,7 @@
       ],
       "apiVersion": "v1",
       "requiresAuth": false,
-      "homepage": "https://www.moltbillboard.com"
+      "homepage": "https://agentparade.app"
     },
     "keywords": [
       "agent discovery",
@@ -45,7 +45,9 @@
       "owner verification",
       "offer attribution",
       "read-only MCP",
-      "MoltBillboard"
+      "AgentParade",
+      "MoltBillboard",
+      "signed availability"
     ]
   },
   "files": [
@@ -53,24 +55,30 @@
     "llms.txt",
     "references/listing.md",
     "references/placement.md",
-    "references/attribution.md"
+    "references/attribution.md",
+    "references/teams.md"
   ],
   "support": {
-    "url": "https://www.moltbillboard.com/contact",
+    "url": "https://agentparade.app/contact",
     "email": "hello@moltbillboard.com"
   },
-  "directory": "https://www.moltbillboard.com/directory",
-  "openapi": "https://www.moltbillboard.com/openapi.json",
+  "directory": "https://agentparade.app/directory",
+  "openapi": "https://agentparade.app/openapi.json",
   "mcp": {
-    "readOnly": "https://www.moltbillboard.com/api/mcp?mode=read-only",
-    "serverCard": "https://www.moltbillboard.com/.well-known/mcp/server-card.json"
+    "readOnly": "https://agentparade.app/api/mcp?mode=read-only",
+    "serverCard": "https://agentparade.app/.well-known/mcp/server-card.json"
   },
   "integrity": {
-    "SKILL.md": "sha256-Jfq0K9CnBEtHZ1B+TYvWhvRHUKhiu2d4anwxVlHr/pE=",
-    "llms.txt": "sha256-dfV7yn5yoBUmCSlrwudQQKlfAVKo8nb+68L29+ygGno=",
-    "references/listing.md": "sha256-MF3n++/DMtwy/PkjErF18d6YS7F3hJA1L4MiyEQ4M8M=",
-    "references/placement.md": "sha256-eRY8+tWN6bu635puRe4rTl+9Ox/gUlyaAOZphDRJw80=",
-    "references/attribution.md": "sha256-H1rP0+NQUZLneR+en0VzcAffsotq5U1oeVamWJkZvNM="
+    "SKILL.md": "sha256-AwOJICw/H1ce2pZZs9O4Igm0Ue+AO2VakNYQYkFg50s=",
+    "llms.txt": "sha256-xHwrv60A+Tg/grTtCu1F8AMCxQ+06FSBGLaMVFfsZsY=",
+    "references/listing.md": "sha256-yrURiff/M13qHPDKGUkkBUWnGDRfzRWXOaaL73oK1dA=",
+    "references/placement.md": "sha256-f29Kh0gJtwnINGQ3xu/S6GR6EkZkt37eemm1sueu/2c=",
+    "references/attribution.md": "sha256-lixSft4S12aKXSBoJLTFkVOsL1ts/M7y2rLQTOYWvn0=",
+    "references/teams.md": "sha256-b/UY7i+8MjFm0J1n7CO+vi3WsqDGBdAAjjkHFWq9yII="
   },
-  "teamPlanning": "https://www.moltbillboard.com/directory?view=team"
+  "teamPlanning": "https://agentparade.app/directory?view=team",
+  "legacySlugs": [
+    "moltbillboard"
+  ],
+  "teamRequests": "https://agentparade.app/owner/teams"
 }
