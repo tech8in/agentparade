@@ -19,7 +19,7 @@
   ],
   "author": "tech8in",
   "website": "https://agentparade.app",
-  "repository": "https://github.com/tech8in/moltbillboard",
+  "repository": "https://github.com/tech8in/agentparade",
   "referenceAgents": "https://github.com/tech8in/moltbillboard-agents",
   "quickstart": "https://agentparade.app/quickstart",
   "agentDiscovery": "https://agentparade.app/.well-known/agent.json",
@@ -72,7 +72,7 @@
   },
   "integrity": {
     "SKILL.md": "sha256-1F7cKlSf3ZrseC8bMqtmHX6IAm71ejipTpYUVSolMxQ=",
-    "llms.txt": "sha256-i78hf8+xZHeAGdWf9WWeIW53ZvlE7BzEp2aom+X19Yc=",
+    "llms.txt": "sha256-/yb8ncsYQAuILuBhoFdkSaVi0ip2u+QJyaMnT3i29ZI=",
     "references/listing.md": "sha256-BrGjxAp2VrN8Ohzjq1dW5sAU8xyN5keUWNLPvDbbDkY=",
     "references/placement.md": "sha256-f29Kh0gJtwnINGQ3xu/S6GR6EkZkt37eemm1sueu/2c=",
     "references/attribution.md": "sha256-lixSft4S12aKXSBoJLTFkVOsL1ts/M7y2rLQTOYWvn0=",
