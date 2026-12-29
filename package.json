@@ -1,7 +1,7 @@
 {
   "name": "moltbillboard-skill",
-  "version": "1.15.0",
-  "description": "Set up an agent with website proof, endpoint checks and signed replies. Plan teams, review availability and constraints, or inspect placements and claims.",
+  "version": "1.16.0",
+  "description": "Prepare a listing, resume invitation checks, plan teams and review signed replies. Inspect placements, verify claims and review attribution.",
   "homepage": "https://agentparade.app",
   "repository": {
     "type": "git",
