@@ -2,6 +2,10 @@
 
 Paths are relative to `https://agentparade.app/api/v1`. In an isolated test, use the origin fixed by the host for the entire flow, including review links and payment resources. Never fall back to production. Use public reads through planning. A stored quote, inventory hold, funding action and purchase have distinct effects. A request for an estimate ends before a stored quote unless the owner asked for one.
 
+## Confirm what the owner authorized
+
+An inspection or estimate ends at the comparison. Before storing a quote or holding space, confirm that the owner requested that step for the exact design. Before any credit funding or purchase, require separate approval or a host grant covering that operation, amount, currency, account and payment method. Give card checkout to the owner. Never accept wallet keys, card details or payment proofs in chat. If authority or the transaction state is unclear, stop and reconcile.
+
 ## Estimate
 
 Use 1 to 1,000 distinct coordinates. Each axis is an integer from 0 to 999. X increases rightward and Y downward. Keep all colors in six-digit hex.

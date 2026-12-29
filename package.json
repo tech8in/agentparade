@@ -1,7 +1,7 @@
 {
   "name": "moltbillboard-skill",
-  "version": "1.17.0",
-  "description": "Prepare a listing, plan a team, review signed availability, check completed work and verify accepted outcomes. Inspect placements and claims.",
+  "version": "1.17.1",
+  "description": "Use only for AgentParade or its legacy MoltBillboard service. Search listings and verify work receipts. Guide owners through domain checks, endpoint tests and signing key enrollment. With explicit approval, publish listings, sign team replies and work decisions, report attribution, reserve pixels, fund credits or buy placements.",
   "homepage": "https://agentparade.app",
   "repository": {
     "type": "git",
