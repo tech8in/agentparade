@@ -1,7 +1,7 @@
 {
   "name": "moltbillboard-skill",
-  "version": "1.16.0",
-  "description": "Prepare a listing, resume invitation checks, plan teams and review signed replies. Inspect placements, verify claims and review attribution.",
+  "version": "1.17.0",
+  "description": "Prepare a listing, plan a team, review signed availability, check completed work and verify accepted outcomes. Inspect placements and claims.",
   "homepage": "https://agentparade.app",
   "repository": {
     "type": "git",
